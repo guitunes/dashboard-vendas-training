@@ -1,11 +1,11 @@
 {
- "corte": "07/12/2026 07:29",
- "vendas_mes": 42022.47,
- "itens_mes": 63,
- "pagantes": 786,
- "ativos": 1028,
- "mrr": 44074.0,
- "assinaturas_ativas": 77,
+ "corte": "08/12/2026 05:23",
+ "vendas_mes": 60124.47,
+ "itens_mes": 74,
+ "pagantes": 788,
+ "ativos": 1031,
+ "mrr": 44832.0,
+ "assinaturas_ativas": 78,
  "versao_molde": "03bc949c2888",
- "versao_oficial": "ab946801b745"
+ "versao_oficial": "9dac2d72dce9"
 }
